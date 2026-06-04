@@ -1,0 +1,38 @@
+{
+  "name": "readme-forge",
+  "version": "1.0.0",
+  "description": "Auto-generate professional README files from any codebase using AI. Point it at a local repo or GitHub URL.",
+  "bin": {
+    "readme-forge": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "readme",
+    "documentation",
+    "ai",
+    "cli",
+    "nvidia",
+    "nim",
+    "developer-tools",
+    "generator",
+    "github",
+    "repo",
+    "openai",
+    "llm"
+  ],
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.5.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
