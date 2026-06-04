@@ -24,6 +24,11 @@
     "github",
     "repo",
     "openai",
+    "llm",
+    "generator",
+    "github",
+    "repo",
+    "openai",
     "llm"
   ],
   "license": "MIT",
