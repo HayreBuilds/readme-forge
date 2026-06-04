@@ -107,3 +107,7 @@ MIT
 ## Privacy
 
 Your code is sent to NVIDIA's NIM inference API. Do not run readme-forge on repositories containing secrets, private keys, or sensitive business logic you cannot share with a third-party API provider. The code sample is truncated to 8,000 characters.
+
+## Privacy
+
+Your code is sent to NVIDIA's NIM inference API. Do not run readme-forge on repositories containing secrets, private keys, or sensitive business logic you cannot share with a third-party API provider. The code sample is truncated to 8,000 characters.
