@@ -106,25 +106,7 @@ export function buildCodeSample(files: FileInfo[], maxChars = 8000): string {
 // buildShortSample returns a condensed sample focused on exports and types
 export function buildShortSample(files: FileInfo[], maxChars = 2000): string {
   const sorted = [...files].sort((a, b) => {
-    const score = (f: FileInfo) => (/index|main|app|server|cli/.test(f.rel) ? 0 : 1) + (f.insertions ?? 0) * -1;
-    return score(a) - score(b);
-  });
-  let out = "";
-  for (const f of sorted) {
-    // Prefer export statements, type definitions
-    const lines = f.content.split("\n")
-      .filter(l => /^(export|interface|type|class|function|const|enum)/.test(l))
-      .slice(0, 20).join("\n");
-    if (lines.length > 0) out += `\n// ${f.rel}\n${lines}`;
-    if (out.length > maxChars) break;
-  }
-  return out;
-}
-
-// buildShortSample returns a condensed sample focused on exports and types
-export function buildShortSample(files: FileInfo[], maxChars = 2000): string {
-  const sorted = [...files].sort((a, b) => {
-    const score = (f: FileInfo) => (/index|main|app|server|cli/.test(f.rel) ? 0 : 1) + (f.insertions ?? 0) * -1;
+    const score = (f: FileInfo) => (/index|main|app|server|cli/.test(f.rel) ? 0 : 1);
     return score(a) - score(b);
   });
   let out = "";
